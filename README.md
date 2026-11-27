@@ -1,2 +1,2 @@
-# data-analytics-practice
-My first data analytics practice, I'm learning how to ask the right question, find data, and analyse it with Python, SQL and Excel.
+Hi, I'm Mariam
+I'm a trained Data Analyst learning and  practicing Data Analytics step by step.
